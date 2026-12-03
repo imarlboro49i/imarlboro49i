@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hola, soy Henry Brito 👋
 
-<!--
-**imarlboro49i/imarlboro49i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero Industrial enfocado en **Análisis de Datos y Optimización de Procesos**. Combino experiencia operativa y atención al cliente con herramientas analíticas para limpiar datos crudos, auditar indicadores (KPIs) y apoyar la toma de decisiones de negocio.
 
-Here are some ideas to get you started:
+#### 🛠️ Stack Técnico
+* **Bases de Datos & SQL:** SQLite, BigQuery, DBeaver (limpieza de cadenas, CTEs, agregaciones, auditoría de calidad de datos).
+* **Hojas de Cálculo & BI:** Google Sheets, Excel (modelado de datos, tableros dinámicos, automatización de métricas).
+* **Programación:** Python (en progreso — reto `#66DaysOfData`).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Proyecto Destacado en Curso
+* **[66DaysOfData-Portfolio](https://github.com/imarlboro49i/66DaysOfData-Portfolio):** Bitácora diaria y casos prácticos orientados a negocio (logística B2B, auditoría de SLA y limpieza de datos).
+
+#### 📫 Contacto
+* **LinkedIn:** [Tu enlace de LinkedIn](https://www.linkedin.com/in/henry-fernando-brito-franceschi/)]
