@@ -11,4 +11,4 @@ Ingeniero Industrial enfocado en **Análisis de Datos y Optimización de Proceso
 * **[66DaysOfData-Portfolio](https://github.com/imarlboro49i/66DaysOfData-Portfolio):** Bitácora diaria y casos prácticos orientados a negocio (logística B2B, auditoría de SLA y limpieza de datos).
 
 #### 📫 Contacto
-* **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/henry-fernando-brito-franceschi/)]
+* **LinkedIn:** [[LinkedIn](https://www.linkedin.com/in/henry-fernando-brito-franceschi/)]
